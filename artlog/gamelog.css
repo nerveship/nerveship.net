@@ -53,7 +53,7 @@ body {
 }
 
 .filter-buttons button.active {
-  background-color: rgba(56, 252, 4, 0.25);
+  background-color: rgba(58, 252, 4, 0.133);
   color: white;
 }
 
